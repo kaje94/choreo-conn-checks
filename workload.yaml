@@ -1,0 +1,20 @@
+apiVersion: openchoreo.dev/v1alpha1
+metadata:
+  name: dock-caller
+endpoints:
+  - name: http
+    port: 8080
+    type: HTTP
+    visibility:
+      - external
+dependencies:
+  endpoints:
+    - component: target-api
+      name: target-api-ep
+      visibility: project
+      envBindings:
+        address: TARGET_URL
+configurations:
+  env:
+    - name: APP_NAME
+      value: dock-caller
