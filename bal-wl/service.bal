@@ -4,7 +4,7 @@ import ballerina/os;
 configurable int port = 8080;
 
 service / on new http:Listener(port) {
-    resource function get check() returns json|error {
+    resource function get probe() returns json|error {
         string target = os:getEnv("TARGET_URL");
         if target == "" {
             return {'from: "bal-wl", target: "", result: "TARGET_URL unset"};
