@@ -4,7 +4,7 @@ metadata:
 dependencies:
   endpoints:
     - component: target-api
-      name: target-api-ep
+      name: endpoint-8080
       visibility: project
       envBindings:
         address: TARGET_URL
