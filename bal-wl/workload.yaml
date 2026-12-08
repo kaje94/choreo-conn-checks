@@ -1,0 +1,10 @@
+apiVersion: openchoreo.dev/v1alpha1
+metadata:
+  name: bal-wl
+dependencies:
+  endpoints:
+    - component: target-api
+      name: target-api-ep
+      visibility: project
+      envBindings:
+        address: TARGET_URL
