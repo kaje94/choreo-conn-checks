@@ -35,7 +35,7 @@ class Handler(BaseHTTPRequestHandler):
         else:
             url = target.rstrip("/") + "/hello" if target else ""
         result = fetch(url) if url else "TARGET_URL unset"
-        self._send(200, {"response": f"v1 TARGET_URL={target} url={url} -> {result}",
+        self._send(200, {"response": f"v2 TARGET_URL={target} url={url} -> {result}",
                          "session_id": req.get("session_id") or "s"})
 
 
